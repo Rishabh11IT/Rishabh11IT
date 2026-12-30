@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Rishabh%20Mishra&fontSize=48&fontColor=ffffff&fontAlignY=38" width="100%" alt="Rishabh Mishra" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:4F46E5,100:00C9FF&height=200&section=header&text=Rishabh%20Mishra&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38" width="100%" alt="Rishabh Mishra" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=2F81F7&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+%2B+Gen+AI;Based+in+Mumbai%2C+India" alt="Full Stack Developer, MERN and Gen AI, Mumbai" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;MERN+Stack+%2B+Gen+AI;Based+in+Mumbai%2C+India" alt="Full Stack Developer, MERN and Gen AI, Mumbai" />
 
 </div>
 
@@ -62,4 +62,4 @@ I like cooking 🍳 and cycling 🚴
 
 ⭐ Feel free to explore my repositories and get in touch!
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:4F46E5,100:00C9FF&height=100&section=footer" width="100%" alt="" />
